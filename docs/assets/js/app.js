@@ -10,7 +10,7 @@
 
   var DATA_URL = 'assets/data/path.json';
   var THEME_KEY = 'leaders-drive:theme';
-  var STEPS_KEY = 'leaders-drive:steps';
+  var STEPS_KEY = 'leaders-drive:done-steps';
 
   var LINKS = {
     spotify: { href: 'https://open.spotify.com/episode/', label: 'Spotify' },
@@ -84,12 +84,17 @@
       '<p>' + esc(chapter.summary) + '</p></td></tr>';
   }
 
-  function stepRowHTML(step, n, done) {
+  /** Stable key for a step, so ticks stay on the right step when steps are added or reordered. */
+  function stepKey(chapter, step) {
+    return chapter.id + ':' + step.title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  }
+
+  function stepRowHTML(step, n, key, done) {
     var total = step.items.reduce(function (sum, item) { return sum + minutes(item.duration); }, 0);
     return '<tr class="week' + (done ? ' done' : '') + '" id="step-' + n + '">' +
       '<td class="wk"><small class="st">Step</small><b>' + pad(n) + '</b>' +
       '<span class="hrs">~' + Math.round(total) + ' min of listening</span>' +
-      '<label><input type="checkbox" data-step="' + n + '"' + (done ? ' checked' : '') + '> Done</label></td>' +
+      '<label><input type="checkbox" data-step="' + esc(key) + '"' + (done ? ' checked' : '') + '> Done</label></td>' +
       '<td class="theme-cell"><h4>' + esc(step.title) + '</h4><p>' + esc(step.summary) + '</p></td>' +
       '<td><div class="items">' + step.items.map(itemHTML).join('') + '</div></td>' +
       '<td class="do"><ul>' + step.actions.map(function (a) { return '<li>' + rich(a) + '</li>'; }).join('') + '</ul></td></tr>';
@@ -118,7 +123,8 @@
       rows.push(chapterRowHTML(chapter));
       chapter.steps.forEach(function (step) {
         n += 1;
-        rows.push(stepRowHTML(step, n, Boolean(done[n])));
+        var key = stepKey(chapter, step);
+        rows.push(stepRowHTML(step, n, key, Boolean(done[key])));
       });
     });
 
@@ -128,10 +134,10 @@
     $('flips').innerHTML = data.quotes.map(quoteHTML).join('');
 
     $('planBody').addEventListener('change', function (e) {
-      var step = e.target.getAttribute('data-step');
-      if (!step) return;
-      done[step] = e.target.checked;
-      $('step-' + step).classList.toggle('done', e.target.checked);
+      var key = e.target.getAttribute('data-step');
+      if (!key) return;
+      done[key] = e.target.checked;
+      e.target.closest('tr').classList.toggle('done', e.target.checked);
       storage.write(STEPS_KEY, done);
     });
 
@@ -186,7 +192,8 @@
 
   initTheme();
 
-  fetch(DATA_URL)
+  // 'no-cache' revalidates with the server every time, so content updates show up straight away.
+  fetch(DATA_URL, { cache: 'no-cache' })
     .then(function (res) {
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return res.json();

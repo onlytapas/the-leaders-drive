@@ -41,6 +41,8 @@ All content lives in `docs/assets/data/path.json`:
 
 Each item is either `"type": "spotify"` with the 22-character episode id from its `open.spotify.com/episode/…` link, or `"type": "youtube"` with the 11-character video id. Durations are `m:ss`, or `h:mm:ss` for long episodes.
 
+The page always re-checks `path.json` with the server, so content changes appear straight away. When you change the CSS or JavaScript, bump the `?v=` number on its link in `index.html` so phones load the new file.
+
 After changing any episode, check every link still opens the right episode (needs internet):
 
 ```
