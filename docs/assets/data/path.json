@@ -32,7 +32,8 @@
           ],
           "actions": [
             "Next time someone asks for an update, **give the answer in your first sentence**. Add details only if they ask.",
-            "In your next call, try **What happened, why it matters, what we do next**. That's the whole framework."
+            "In your next call, try **What happened, why it matters, what we do next**. That's the whole framework.",
+            "Record yourself for three minutes answering **\"Tell me about your work\"** without preparing. Keep it. You'll listen to it again at the end of the path."
           ]
         },
         {
@@ -60,7 +61,7 @@
           ],
           "actions": [
             "When a question surprises you, **pause for a breath before answering**. Silence feels longer to you than to them.",
-            "Before you answer, ask yourself: **what's the one thing they need to hear?** Say that first."
+            "When someone asks your view, try **PREP**: your Point, the Reason, one Example, then your Point again. It keeps you clear and stops rambling."
           ]
         },
         {
@@ -194,6 +195,25 @@
           ]
         },
         {
+          "title": "Manage up",
+          "summary": "Understand what your leaders need, and become someone they trust with bigger things.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "2jeLLwkj02DQO7bW6Hy36B",
+              "title": "Strategies for managing up",
+              "show": "Big Swings Only",
+              "speaker": "Dave Stachowiak",
+              "duration": "29:15",
+              "why": "The host of Coaching for Leaders on what managing up really means, and how to do it well."
+            }
+          ],
+          "actions": [
+            "Write down your manager's **three biggest concerns right now**. Then check: does your next update speak to any of them?",
+            "Next time you raise a problem, **bring one possible solution with it**, even if it's only a first idea."
+          ]
+        },
+        {
           "title": "Show your value",
           "summary": "Turn activity into impact, and presentations into decisions.",
           "items": [
@@ -227,6 +247,7 @@
           ],
           "actions": [
             "Rewrite one status update as **outcomes**: time saved, money saved, risk avoided, customers helped.",
+            "Tell your next update as a **90-second story**: the situation, the problem, what you noticed, what you did, and what changed.",
             "Shape your next presentation as **problem, outcome, short demo, impact, ask**. Five slides is plenty."
           ]
         }
@@ -240,8 +261,8 @@
       "summary": "Real leaders get things done through people who don't report to them. And they disagree without damage.",
       "steps": [
         {
-          "title": "Disagree well",
-          "summary": "Push back respectfully, even with your boss.",
+          "title": "Disagree and negotiate well",
+          "summary": "Push back respectfully, even with your boss, and find agreement when the other side has more power.",
           "items": [
             {
               "type": "spotify",
@@ -260,6 +281,15 @@
               "speaker": "Amy Gallo",
               "duration": "10:34",
               "why": "HBR's expert on conflict at work. Short and practical."
+            },
+            {
+              "type": "spotify",
+              "id": "61aLb079ITJOQc7jI63CjR",
+              "title": "Three practices for thriving in negotiations",
+              "show": "Coaching for Leaders #669",
+              "speaker": "William Ury",
+              "duration": "39:29",
+              "why": "Co-author of Getting to Yes, the best-known book on negotiation. Calm, wise and practical."
             }
           ],
           "actions": [
@@ -370,9 +400,37 @@
           ]
         },
         {
-          "title": "Grow leaders, not followers",
-          "summary": "Hear a real coaching session play out.",
+          "title": "Make it safe to speak up",
+          "summary": "Build a team where problems come to you early, not late.",
           "items": [
+            {
+              "type": "spotify",
+              "id": "6kHyRbVhr5WXcd0GDLMKyK",
+              "title": "How to build psychological safety",
+              "show": "Coaching for Leaders #404",
+              "speaker": "Amy Edmondson",
+              "duration": "39:45",
+              "why": "The Harvard professor who defined psychological safety. Simple habits with a big effect."
+            }
+          ],
+          "actions": [
+            "When someone brings you bad news, **thank them first**, then ask how you can help.",
+            "Say **\"I don't know, what do you think?\"** in your next team meeting. It gives others permission to speak up too."
+          ]
+        },
+        {
+          "title": "Grow leaders, not followers",
+          "summary": "Hand over real ownership, and hear a real coaching session play out.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "5vkMMZsZoSsObwfMk5RQqA",
+              "title": "How to delegate and unlock growth",
+              "show": "The Modern Manager #376",
+              "speaker": "Chris Ronzio",
+              "duration": "30:49",
+              "why": "Why managers hold on to work, and a simple way to let go without losing quality."
+            },
             {
               "type": "spotify",
               "id": "7F6DvRtFOoySAswbu8vtlo",
@@ -384,7 +442,7 @@
             }
           ],
           "actions": [
-            "Pick one thing you usually do yourself and **hand it over fully** to someone in your team.",
+            "Pick one thing you usually do yourself and **hand over the outcome, not the steps**, to someone in your team.",
             "Agree on **how you'll check in**, then step back and let them own it."
           ]
         }
@@ -395,8 +453,27 @@
       "label": "Chapter 7",
       "title": "Vision",
       "highlight": "set the direction",
-      "summary": "Leaders don't just deliver the plan. They say where things should go next, and bring people with them.",
+      "summary": "Leaders don't just deliver the plan. They understand the business, say where things should go next, and bring people with them.",
       "steps": [
+        {
+          "title": "Know how the business works",
+          "summary": "Understand the few things every business runs on, so your ideas speak to them.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "4Dy2vgsThmE2mLSjPwYVp8",
+              "title": "The 5 business drivers explained simply",
+              "show": "The Business Acumen Podcast",
+              "speaker": "Kevin Cope",
+              "duration": "47:38",
+              "why": "Cash, profit, assets, growth and people. A simple lens senior leaders use for every decision."
+            }
+          ],
+          "actions": [
+            "Pick one piece of your work and ask: **which business driver does it help?** Cash, profit, assets, growth or people.",
+            "In your next senior conversation, **link your point to one of those drivers** in a single sentence."
+          ]
+        },
         {
           "title": "Think in strategy",
           "summary": "Find the real problem, and learn from leaders who changed direction.",
@@ -450,6 +527,7 @@
           ],
           "actions": [
             "Present your vision to your leaders. **Five slides, ten minutes, one clear ask.**",
+            "Record yourself answering **\"Tell me about your work\"** again, and play your first recording next to it. **Hear how far you've come.**",
             "Then start again from Chapter 1, **with bigger rooms and braver asks**."
           ]
         }
@@ -457,6 +535,15 @@
     }
   ],
   "night": [
+    {
+      "type": "spotify",
+      "id": "4IzpgR6RCEkRqMHbJF38Wp",
+      "title": "How to speak clearly and with confidence",
+      "show": "Huberman Lab",
+      "speaker": "Matt Abrahams",
+      "duration": "2:26:21",
+      "why": "A long weekend deep dive with the Stanford teacher behind Chapter 1. Listen in parts."
+    },
     {
       "type": "spotify",
       "id": "0vKe8TotrK3kWr9hzwMozv",

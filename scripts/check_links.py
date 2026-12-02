@@ -35,8 +35,9 @@ def check(item):
         seconds = re.search(r'music:duration" content="(\d+)"', page)
         found = html.unescape(title.group(1)) if title else ""
         if seconds:
-            minutes, secs = divmod(int(seconds.group(1)), 60)
-            found += f"  [{minutes}:{secs:02d}]"
+            hours, rest = divmod(int(seconds.group(1)), 3600)
+            minutes, secs = divmod(rest, 60)
+            found += f"  [{hours}:{minutes:02d}:{secs:02d}]" if hours else f"  [{minutes}:{secs:02d}]"
         return found
     oembed = f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={item['id']}"
     return json.loads(fetch(oembed))["title"]

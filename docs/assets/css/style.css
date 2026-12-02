@@ -221,7 +221,7 @@ table.plan { table-layout: fixed; }
 .do li strong { color: var(--ink); font-weight: 500; }
 
 /* Night */
-.night { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 30px; }
+.night { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
 .night .item { padding: 18px; }
 
 /* Flip cards */

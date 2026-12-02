@@ -6,10 +6,10 @@ A lifelong listening path for leaders. Hand-picked podcast episodes and short ta
 
 ## What it is
 
-- **Seven chapters, fourteen steps:** Clarity, Voice, Language, Influence, Ownership, People and Vision. The path starts with the smallest habit, saying things clearly, and ends with sharing your own vision.
+- **Seven chapters, seventeen steps:** Clarity, Voice, Language, Influence, Ownership, People and Vision. The path starts with the smallest habit, saying things clearly, and ends with sharing your own vision.
 - **Listen and watch:** every pick shows the speaker, the show, the exact length and why it is worth your time. Tap it to open the episode in Spotify or the talk in YouTube.
 - **Try this:** plain, practical actions to use at work after each step.
-- **Night listening:** lighter, story-led conversations.
+- **Night listening:** lighter, story-led conversations, plus one long deep dive.
 - **Hidden cards:** quotes from well-known leaders, revealed with a tap.
 - Light and dark mode. Works on phones and desktops.
 
@@ -39,7 +39,7 @@ All content lives in `docs/assets/data/path.json`:
 - **night**: night-listening picks.
 - **quotes**: the hidden cards.
 
-Each item is either `"type": "spotify"` with the 22-character episode id from its `open.spotify.com/episode/…` link, or `"type": "youtube"` with the 11-character video id. Durations are `m:ss`.
+Each item is either `"type": "spotify"` with the 22-character episode id from its `open.spotify.com/episode/…` link, or `"type": "youtube"` with the 11-character video id. Durations are `m:ss`, or `h:mm:ss` for long episodes.
 
 After changing any episode, check every link still opens the right episode (needs internet):
 

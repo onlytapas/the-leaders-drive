@@ -43,9 +43,9 @@
     return esc(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   }
 
+  /** "m:ss" or "h:mm:ss" to minutes. */
   function minutes(duration) {
-    var parts = duration.split(':');
-    return Number(parts[0]) + Number(parts[1]) / 60;
+    return duration.split(':').reduce(function (total, part) { return total * 60 + Number(part); }, 0) / 60;
   }
 
   function pad(n) { return n < 10 ? '0' + n : String(n); }

@@ -4,7 +4,7 @@ import re
 
 SPOTIFY_ID = re.compile(r"^[A-Za-z0-9]{22}$")
 YOUTUBE_ID = re.compile(r"^[A-Za-z0-9_-]{11}$")
-DURATION = re.compile(r"^\d{1,3}:[0-5]\d$")
+DURATION = re.compile(r"^(?:\d{1,2}:[0-5]\d|\d{1,2}:[0-5]\d:[0-5]\d)$")
 ITEM_FIELDS = {"type", "id", "title", "show", "speaker", "duration", "why"}
 
 # The path is evergreen and domain-neutral: no calendar, no weeks, no single profession.
