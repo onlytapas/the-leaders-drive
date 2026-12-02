@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Node (not used, kept out just in case)
+node_modules/
+
+# Secrets: never commit keys, tokens or credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+*.secret
+.npmrc
+.pypirc
+
+# Local AI-assistant settings and private notes
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Logs
+*.log

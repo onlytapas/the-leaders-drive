@@ -1,0 +1,537 @@
+{
+  "chapters": [
+    {
+      "id": "ch1",
+      "label": "Chapter 1",
+      "title": "Clarity",
+      "highlight": "say it simply",
+      "summary": "The smallest habit with the biggest effect. Lead with the point, say less, and let it land.",
+      "steps": [
+        {
+          "title": "Start with the point",
+          "summary": "One simple structure you can use from tomorrow.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "6NtNbap5uPh7Dt47ek4bbP",
+              "title": "What / So What / Now What",
+              "show": "Think Fast Talk Smart #7",
+              "speaker": "Matt Abrahams",
+              "duration": "3:54",
+              "why": "Four minutes, one framework. The easiest possible first step."
+            },
+            {
+              "type": "youtube",
+              "id": "-FOCpMAww28",
+              "title": "TED's secret to great public speaking",
+              "show": "TED",
+              "speaker": "Chris Anderson",
+              "duration": "7:57",
+              "why": "One idea per talk, and give people a reason to care first."
+            }
+          ],
+          "actions": [
+            "Next time someone asks for an update, **give the answer in your first sentence**. Add details only if they ask.",
+            "In your next call, try **What happened, why it matters, what we do next**. That's the whole framework."
+          ]
+        },
+        {
+          "title": "Think on your feet",
+          "summary": "Stay calm and structured when you're put on the spot.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "1kvtHwaRMhu2U3QWGtzg0U",
+              "title": "How to speak successfully when put on the spot",
+              "show": "Think Fast Talk Smart #107",
+              "speaker": "Matt Abrahams",
+              "duration": "20:21",
+              "why": "The heart of his Stanford method. Practical tools you can use the same day."
+            },
+            {
+              "type": "spotify",
+              "id": "2h7zr99tMHqbVjqJXUgILE",
+              "title": "Four principles of powerful, focused communication",
+              "show": "Think Fast Talk Smart #127",
+              "speaker": "Matt Abrahams",
+              "duration": "22:27",
+              "why": "Concise, relevant, accessible, precise. Four points that are easy to remember."
+            }
+          ],
+          "actions": [
+            "When a question surprises you, **pause for a breath before answering**. Silence feels longer to you than to them.",
+            "Before you answer, ask yourself: **what's the one thing they need to hear?** Say that first."
+          ]
+        },
+        {
+          "title": "Say less, land more",
+          "summary": "Stop over-explaining. Being brief is a form of respect.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "2fIT5IXND7uwd3YkXoeqz2",
+              "title": "5 signs you're over-explaining",
+              "show": "Speak Up #481",
+              "speaker": "Laura Camacho",
+              "duration": "10:36",
+              "why": "An executive communication coach on the \"too long, too detailed\" trap."
+            },
+            {
+              "type": "spotify",
+              "id": "22i1PrlmzCHP8zYsiAgi1V",
+              "title": "Simplify! Communicate complex ideas simply",
+              "show": "Think Fast Talk Smart #109",
+              "speaker": "Matt Abrahams",
+              "duration": "23:58",
+              "why": "How to explain hard things without jargon or dumbing them down."
+            }
+          ],
+          "actions": [
+            "Take your next email or slide deck and **cut it in half**. Then see if anyone misses what you removed.",
+            "Explain your current work to a friend outside your field. **If they get it, your leaders will too.**"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "label": "Chapter 2",
+      "title": "Voice",
+      "highlight": "sound like a leader",
+      "summary": "How you say it matters as much as what you say. Slow down, pause, and own the room.",
+      "steps": [
+        {
+          "title": "Slow down",
+          "summary": "Pace, tone and the power of silence.",
+          "items": [
+            {
+              "type": "youtube",
+              "id": "eIho2S0ZahI",
+              "title": "How to speak so that people want to listen",
+              "show": "TED",
+              "speaker": "Julian Treasure",
+              "duration": "9:58",
+              "why": "A voice expert who demonstrates every tool live. Best watched, not just heard."
+            },
+            {
+              "type": "spotify",
+              "id": "2O4BNVX72vcvuFSdldNbsc",
+              "title": "The power of the pause",
+              "show": "Chats with Yvonne #87",
+              "speaker": "Yvonne",
+              "duration": "34:09",
+              "why": "Why a pause sounds confident, and how to use one well."
+            }
+          ],
+          "actions": [
+            "After every important point, **stop and count \"one, two\" in your head**. It will feel long. To them, it sounds confident.",
+            "Record yourself on your next video call. **Listen to just the first two minutes.** You'll hear exactly where you rush."
+          ]
+        },
+        {
+          "title": "Calm under pressure",
+          "summary": "Handle nerves, and move from expert to leader in how you speak.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "2G269yezGe4mJPqnRAuWFX",
+              "title": "Authenticity, anxiety and controlling your pace",
+              "show": "Think Fast Talk Smart #283",
+              "speaker": "Matt Abrahams",
+              "duration": "18:34",
+              "why": "Quick answers to real questions, including how to control your speaking pace."
+            },
+            {
+              "type": "spotify",
+              "id": "5cp7VtDry2TWLT4inbEBJg",
+              "title": "When technical communication becomes leadership",
+              "show": "Teach the Geek #392",
+              "speaker": "Ohad Parush",
+              "duration": "27:24",
+              "why": "Why experts lose non-expert rooms, from someone who fixed it for himself."
+            }
+          ],
+          "actions": [
+            "Before a big meeting, **write your first sentence and say it out loud twice**. A strong start calms everything after it.",
+            "Notice when you slip into detail. **Ask yourself: does this person need this?** If not, leave it out."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "label": "Chapter 3",
+      "title": "Language",
+      "highlight": "speak to senior leaders",
+      "summary": "Senior people listen for one thing: what does this change for us? Learn to answer it before they ask.",
+      "steps": [
+        {
+          "title": "How leaders listen",
+          "summary": "How executives take in information, and why your recommendation goes first.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "2GTzwIjtFZnVLARa7JLt59",
+              "title": "The way to influence executives",
+              "show": "Coaching for Leaders #450",
+              "speaker": "Nancy Duarte",
+              "duration": "39:49",
+              "why": "She has shaped presentations for Apple and TED. The best single episode on this path."
+            },
+            {
+              "type": "spotify",
+              "id": "34W6aXcAt1Id4Hvk8M57Zg",
+              "title": "From expert to executive: keeping credibility as you rise",
+              "show": "Engineering Leadership #222",
+              "speaker": "Prashant Ramarao",
+              "duration": "43:38",
+              "why": "An Indian-origin leader on talking to non-specialist executives as you move up."
+            }
+          ],
+          "actions": [
+            "Before any meeting with seniors, **write the one line you want them to remember**. Build everything around it.",
+            "Open with your recommendation: **\"I recommend X, for three reasons.\"** Then give the reasons."
+          ]
+        },
+        {
+          "title": "Show your value",
+          "summary": "Turn activity into impact, and presentations into decisions.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "3tHnD2bt3d0gsUxtYOxPwb",
+              "title": "How to communicate project value to leadership",
+              "show": "Project Management Podcast #535",
+              "speaker": "Barbara Kephart",
+              "duration": "47:20",
+              "why": "For people who deliver well but struggle to show it. Link your numbers to their goals."
+            },
+            {
+              "type": "youtube",
+              "id": "rE2lIo2iVjE",
+              "title": "5 'influence tricks' to get a yes from executives",
+              "show": "Duarte",
+              "speaker": "Duarte team",
+              "duration": "8:20",
+              "why": "Five fast, practical tips for getting a decision in the room."
+            },
+            {
+              "type": "spotify",
+              "id": "4sLftwdvhnKHvft9DLWZZT",
+              "title": "Great Demo! Build the demo around their problem",
+              "show": "Making SEAMless Sales",
+              "speaker": "Peter Cohan",
+              "duration": "60:43",
+              "why": "From the author of Great Demo!. Show the \"wow\" first and skip the setup."
+            }
+          ],
+          "actions": [
+            "Rewrite one status update as **outcomes**: time saved, money saved, risk avoided, customers helped.",
+            "Shape your next presentation as **problem, outcome, short demo, impact, ask**. Five slides is plenty."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "label": "Chapter 4",
+      "title": "Influence",
+      "highlight": "lead beyond your team",
+      "summary": "Real leaders get things done through people who don't report to them. And they disagree without damage.",
+      "steps": [
+        {
+          "title": "Disagree well",
+          "summary": "Push back respectfully, even with your boss.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "4p10JVil9tilzZwTljSCtY",
+              "title": "The art of disagreeing without conflict",
+              "show": "Think Fast Talk Smart #136",
+              "speaker": "Matt Abrahams",
+              "duration": "23:50",
+              "why": "Gives you phrases you can reuse the same day."
+            },
+            {
+              "type": "spotify",
+              "id": "5HshJhjecRIfwuthOAt9fy",
+              "title": "How to disagree with your boss",
+              "show": "HBR On Leadership",
+              "speaker": "Amy Gallo",
+              "duration": "10:34",
+              "why": "HBR's expert on conflict at work. Short and practical."
+            }
+          ],
+          "actions": [
+            "Next time you disagree, **start with what you agree on**, then add your view: \"I see it a bit differently, and here's why.\"",
+            "In one senior meeting, **give one clear recommendation instead of a list of options**."
+          ]
+        },
+        {
+          "title": "Win support",
+          "summary": "Build trust and buy-in with people you don't manage.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "20hZXjXIRMzt5VjCnkDn7L",
+              "title": "Influence without authority",
+              "show": "Scott & Mark Learn To…",
+              "speaker": "Scott Hanselman & Mark Russinovich",
+              "duration": "18:32",
+              "why": "Two senior Microsoft leaders. Funny, energetic and hard to tune out."
+            },
+            {
+              "type": "spotify",
+              "id": "5MUjN5UYzkoqfZcLjtPXQe",
+              "title": "Stakeholder management made simple: 3 steps",
+              "show": "The People Performance Podcast",
+              "speaker": "T2 team",
+              "duration": "36:30",
+              "why": "Map, manage and influence. A framework you can carry in your head."
+            }
+          ],
+          "actions": [
+            "For one important piece of work, **list who decides, who worries and who could block it**. Talk to each of them early.",
+            "Help someone in another team with something small. **Trust is built before you need it.**"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "label": "Chapter 5",
+      "title": "Ownership",
+      "highlight": "deliver without drama",
+      "summary": "The best leaders don't handle crises well. They spot them early so the crisis never comes.",
+      "steps": [
+        {
+          "title": "See trouble early",
+          "summary": "Warning signs, and how to stop firefighting.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "5D0w3WzlYV6cjN677T0a5J",
+              "title": "Catch project trouble early and protect your delivery",
+              "show": "Project Management Podcast #543",
+              "speaker": "Matthew Oleniuk",
+              "duration": "54:55",
+              "why": "A clear list of red flags that a piece of work is heading for trouble."
+            },
+            {
+              "type": "spotify",
+              "id": "3CWAvANY5Z559hx0xzR3YZ",
+              "title": "How to lead projects and people without chaos",
+              "show": "The Modern Manager #378",
+              "speaker": "James Louttit",
+              "duration": "33:28",
+              "why": "Practical and conversational. How to get out of firefighting mode."
+            }
+          ],
+          "actions": [
+            "Take 15 minutes to **look at your two riskiest pieces of work**. What could go wrong, and who should know now?",
+            "Share a risk **before** it becomes a problem. People remember who warned them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "label": "Chapter 6",
+      "title": "People",
+      "highlight": "build your legacy",
+      "summary": "The real test of a leader is how strong the team is when the leader isn't in the room.",
+      "steps": [
+        {
+          "title": "Feedback and coaching",
+          "summary": "Feedback that lands, and coaching by asking rather than telling.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "6XSH2ygjzRldzlOYAjUcDv",
+              "title": "Radical Candor: the communication shift",
+              "show": "Think Fast Talk Smart #105",
+              "speaker": "Kim Scott",
+              "duration": "33:03",
+              "why": "Ex-Google and Apple. Care personally, challenge directly, told through vivid stories."
+            },
+            {
+              "type": "spotify",
+              "id": "0ccRsDmuWXrvECqs8mL1Rc",
+              "title": "How to tame your advice monster",
+              "show": "TED Talks Daily",
+              "speaker": "Michael Bungay Stanier",
+              "duration": "18:22",
+              "why": "Author of The Coaching Habit. Funny, with one big idea: stay curious a little longer."
+            }
+          ],
+          "actions": [
+            "Give one person **honest, kind feedback**. Be specific about what they did and why it matters.",
+            "In your next one-to-one, **ask \"What's on your mind?\"** and resist giving advice for the first five minutes."
+          ]
+        },
+        {
+          "title": "Grow leaders, not followers",
+          "summary": "Hear a real coaching session play out.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "7F6DvRtFOoySAswbu8vtlo",
+              "title": "How do I hold my team accountable?",
+              "show": "Coaching Real Leaders",
+              "speaker": "Muriel Wilkins",
+              "duration": "53:38",
+              "why": "A real leader coached live by an HBR coach. It plays out like a drama."
+            }
+          ],
+          "actions": [
+            "Pick one thing you usually do yourself and **hand it over fully** to someone in your team.",
+            "Agree on **how you'll check in**, then step back and let them own it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "label": "Chapter 7",
+      "title": "Vision",
+      "highlight": "set the direction",
+      "summary": "Leaders don't just deliver the plan. They say where things should go next, and bring people with them.",
+      "steps": [
+        {
+          "title": "Think in strategy",
+          "summary": "Find the real problem, and learn from leaders who changed direction.",
+          "items": [
+            {
+              "type": "spotify",
+              "id": "39gx8E7pKB8RA5IgGsd4WB",
+              "title": "What separates good strategy from bad",
+              "show": "Inside the Strategy Room #134",
+              "speaker": "Richard Rumelt",
+              "duration": "44:17",
+              "why": "The leading voice on strategy. Spot empty slogans and find the crux."
+            },
+            {
+              "type": "spotify",
+              "id": "1EulYeHYWc79vKOTNmsoeM",
+              "title": "Satya Nadella on the journey and what comes next",
+              "show": "Minus One",
+              "speaker": "Satya Nadella",
+              "duration": "53:08",
+              "why": "From engineer to CEO. How he reset a culture and set a new direction."
+            }
+          ],
+          "actions": [
+            "Write one page on **where your team or field should be heading**: the real problem, your bet, and three moves.",
+            "Share it with one person you trust and **ask what's missing**."
+          ]
+        },
+        {
+          "title": "Share your vision",
+          "summary": "Tell it as a story, and make it stick.",
+          "items": [
+            {
+              "type": "youtube",
+              "id": "1nYFpuc2Umk",
+              "title": "The common structure of the greatest communicators",
+              "show": "TEDx",
+              "speaker": "Nancy Duarte",
+              "duration": "18:12",
+              "why": "\"What is\" versus \"what could be\". The shape behind great talks."
+            },
+            {
+              "type": "youtube",
+              "id": "OeV2fHEM4RI",
+              "title": "Create slides people will remember",
+              "show": "Harvard Business Review",
+              "speaker": "HBR",
+              "duration": "2:34",
+              "why": "A two-minute check before you build the final deck."
+            }
+          ],
+          "actions": [
+            "Present your vision to your leaders. **Five slides, ten minutes, one clear ask.**",
+            "Then start again from Chapter 1, **with bigger rooms and braver asks**."
+          ]
+        }
+      ]
+    }
+  ],
+  "night": [
+    {
+      "type": "spotify",
+      "id": "0vKe8TotrK3kWr9hzwMozv",
+      "title": "Indra Nooyi on leading people",
+      "show": "ReThinking with Adam Grant",
+      "speaker": "Indra Nooyi",
+      "duration": "45:52",
+      "why": "The ex-PepsiCo CEO on mentoring and backing ideas from juniors. Warm and personal."
+    },
+    {
+      "type": "spotify",
+      "id": "5B6xyPviJYyGgiBEYfL1FY",
+      "title": "How Indra Nooyi built her presence",
+      "show": "How to Own the Room 14.3",
+      "speaker": "Viv Groskop",
+      "duration": "34:27",
+      "why": "A presence coach on how Nooyi went from outsider to commanding any room."
+    }
+  ],
+  "quotes": [
+    {
+      "theme": "Visible",
+      "question": "What gets you",
+      "highlight": "noticed?",
+      "quote": "Be so good they can't ignore you.",
+      "author": "Steve Martin"
+    },
+    {
+      "theme": "Leader",
+      "question": "What is a leader",
+      "highlight": "for?",
+      "quote": "Leadership is not about being in charge. It is about taking care of those in your charge.",
+      "author": "Simon Sinek"
+    },
+    {
+      "theme": "Role model",
+      "question": "When does success",
+      "highlight": "change?",
+      "quote": "Before you are a leader, success is all about growing yourself. When you become a leader, success is all about growing others.",
+      "author": "Jack Welch"
+    },
+    {
+      "theme": "Asset",
+      "question": "Busy, or",
+      "highlight": "valuable?",
+      "quote": "Efficiency is doing things right. Effectiveness is doing the right things.",
+      "author": "Peter Drucker"
+    },
+    {
+      "theme": "Learner",
+      "question": "What keeps you",
+      "highlight": "growing?",
+      "quote": "The learn-it-all does better than the know-it-all.",
+      "author": "Satya Nadella"
+    },
+    {
+      "theme": "Quality",
+      "question": "Where does quality",
+      "highlight": "come from?",
+      "quote": "Quality is never an accident. It is always the result of intelligent effort.",
+      "author": "John Ruskin"
+    },
+    {
+      "theme": "Coach",
+      "question": "How do you give",
+      "highlight": "hard feedback?",
+      "quote": "Radical Candor is caring personally while challenging directly.",
+      "author": "Kim Scott"
+    },
+    {
+      "theme": "Communicator",
+      "question": "What do great listeners",
+      "highlight": "hear?",
+      "quote": "The most important thing in communication is hearing what isn't said.",
+      "author": "Peter Drucker"
+    }
+  ]
+}

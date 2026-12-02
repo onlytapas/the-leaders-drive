@@ -1,0 +1,38 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test and lint tools
+        run: pip install -r requirements.txt
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Formatting
+        run: ruff format --check .
+
+      - name: JavaScript syntax
+        run: for f in docs/assets/js/*.js; do node --check "$f"; done
+
+      - name: Data file is valid JSON
+        run: python -m json.tool docs/assets/data/path.json > /dev/null
+
+      # Chrome is preinstalled on GitHub's Ubuntu runners, so the browser checks run here too.
+      - name: Tests
+        run: pytest
