@@ -174,19 +174,36 @@
   }
 
   function initReveal() {
-    var items = document.querySelectorAll('.reveal:not(.in)');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.reveal:not(.in)'));
+    var show = function (el) { el.classList.add('in'); };
+
+    // Anything taller than the screen (like the path table on a phone) is shown straight away:
+    // it can never be fully in view, so fading it in only risks leaving it hidden.
+    items = items.filter(function (el) {
+      if (el.offsetHeight > window.innerHeight) {
+        show(el);
+        return false;
+      }
+      return true;
+    });
+
     if (!('IntersectionObserver' in window)) {
-      items.forEach(function (el) { el.classList.add('in'); });
+      items.forEach(show);
       return;
     }
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('in');
+          show(entry.target);
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, {
+      // Reveal as soon as any part is on screen. A percentage threshold never fires for sections
+      // taller than the screen (the path table on a phone is many screens tall).
+      threshold: 0,
+      rootMargin: '0px 0px -40px 0px'
+    });
     items.forEach(function (el) { io.observe(el); });
   }
 

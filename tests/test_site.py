@@ -76,9 +76,20 @@ def test_app_escapes_data_before_rendering():
 # ---------- browser checks ----------
 
 PROBE = r"""
-window.addEventListener('load', function () {
-  setTimeout(function () {
+(function () {
+  var started = Date.now();
+  var scrolled = false;
+  var timer = setInterval(function () {
     var q = function (s) { return document.querySelectorAll(s); };
+    var step = document.getElementById('step-3');
+    if (step && !scrolled) {
+      step.scrollIntoView({ behavior: 'instant', block: 'start' });
+      scrolled = true;
+      return;
+    }
+    var visible = document.querySelector('.table-wrap').classList.contains('in');
+    if (!(scrolled && visible) && Date.now() - started < 4000) return;
+    clearInterval(timer);
     var d = document.documentElement;
     var bad = 0;
     q('a[href^="#"]').forEach(function (a) {
@@ -95,11 +106,12 @@ window.addEventListener('load', function () {
       quotes: q('.flip').length,
       status: q('#planBody .status').length,
       brokenAnchors: bad,
+      pathVisible: visible,
       overflow: d.scrollWidth - d.clientWidth
     });
     document.body.appendChild(out);
-  }, 600);
-});
+  }, 150);
+})();
 """
 
 
@@ -133,7 +145,7 @@ def _probe(url, width):
             "--no-sandbox",
             "--hide-scrollbars",
             f"--window-size={width},900",
-            "--virtual-time-budget=5000",
+            "--virtual-time-budget=8000",
             "--dump-dom",
             url,
         ],
@@ -156,4 +168,5 @@ def test_page_renders(server, path_data, all_items, width):
     assert result["items"] + result["night"] == len(all_items)
     assert result["quotes"] == len(path_data["quotes"])
     assert result["brokenAnchors"] == 0
+    assert result["pathVisible"], "the path table stays invisible when scrolled into view"
     assert result["overflow"] <= 0, f"sideways scrolling at {width}px"
